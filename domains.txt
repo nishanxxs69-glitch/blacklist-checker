@@ -1,0 +1,7 @@
+# Sample targets for bulk checking — one domain/URL per line.
+# Lines starting with # are ignored.
+example.com
+google.com
+# Add your own domains below, one per line:
+# yoursite.com
+# https://example.org

@@ -1,0 +1,6 @@
+# No third-party dependencies.
+# The checker uses only the Python 3.8+ standard library
+# (urllib, ssl, socket, argparse, json).
+#
+# Optional, for development / testing only:
+# pytest>=7.0
